@@ -1,0 +1,10 @@
+{
+  "name": "ai-chat-streamlit",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo 'No build step required'",
+    "start": "streamlit run ai_chat.py --server.port $PORT"
+
+  }
+}
